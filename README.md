@@ -59,5 +59,3 @@ do
  esac
  echo ""
 done
-RESULT
-The shell script successfully
